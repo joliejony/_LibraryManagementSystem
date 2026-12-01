@@ -21,9 +21,8 @@
             <a href="html/MyAccount.html">My Account</a>
         </nav>
         <details class="account-menu">
-            <summary><span class="user-icon" aria-hidden="true">♙</span> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
+            <summary><svg class="user-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.6-4 2.9-6 6.5-6s5.9 2 6.5 6"></path></svg> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
             <div class="account-menu-panel">
-                <a href="html/MyAccount.html">My Account</a>
                 <a href="html/Help.html">Help &amp; FAQ</a>
                 <a href="html/Login.html">Log out</a>
             </div>
@@ -61,17 +60,9 @@
                 </button>
 
                 <section class="format-options" aria-labelledby="format-title">
-                    <h2 id="format-title">Choose a format</h2>
-                    <label class="format-select-label" for="book-format">Format</label>
-                    <form class="hold-controls" action="html/PlaceHold.html" method="get">
-                        <select id="book-format" name="format" required>
-                            <option value="" selected disabled>Choose a format</option>
-                            <option value="book">Book</option>
-                            <option value="ebook">eBook</option>
-                            <option value="audiobook">Audiobook</option>
-                        </select>
-                        <button class="place-hold-action" type="submit">Place Hold</button>
-                    </form>
+                    <h2 id="format-title">Ready to borrow?</h2>
+                    <p>Choose a format and pickup branch together on the next step.</p>
+                    <a class="place-hold-action" data-start-hold href="html/PlaceHold.html?book=to-kill-a-mockingbird">Choose format and place a hold <span aria-hidden="true">→</span></a>
                 </section>
 
                 <a class="availability-action" href="html/BookAvailability.html">View location &amp; availability <span aria-hidden="true">→</span></a>

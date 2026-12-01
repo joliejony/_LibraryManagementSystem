@@ -77,7 +77,7 @@
 .hold-book-format {
     margin: 5px 0 0;
     color: #52636a;
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .hold-book-info .favourite-action {
@@ -95,7 +95,7 @@
 .pickup-description {
     margin: 9px 0 20px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.65;
 }
 
@@ -103,7 +103,7 @@
     display: block;
     margin-bottom: 7px;
     color: #34464d;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
 }
 
@@ -115,7 +115,7 @@
     border-radius: 5px;
     background: #fff;
     color: #35464e;
-    font: 600 11px var(--sans);
+    font: 600 12px var(--sans);
 }
 
 .confirm-hold-button {
@@ -145,7 +145,7 @@
     display: inline-block;
     margin-top: 13px;
     color: var(--blue);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     text-decoration: none;
 }
