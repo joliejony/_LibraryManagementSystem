@@ -17,7 +17,7 @@ All pages link to each other from the navigation bar. If you use VS Code, the **
 
 | Page | File | What it shows |
 | --- | --- | --- |
-| Home | `html/index.html` | Search, browse by audience (kids, teens, adults, eBooks), staff picks and upcoming events |
+| Home | `index.html` | Search, browse by audience (kids, teens, adults, eBooks), staff picks and upcoming events |
 | Browse | `html/Browse.html` | Search and filter the 11 sample catalogue titles by age group, format and availability; sort results |
 | Book details | `html/BookDetails.html?book=...` | Details for the selected title, with rating, saving and format choice |
 | Book availability | `html/BookAvailability.html?book=...` | Sample location or online availability for the selected title |
