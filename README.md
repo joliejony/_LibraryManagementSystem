@@ -9,9 +9,9 @@ It is a front-end prototype only. There is no server or database, so logins, hol
 No install or build step is needed. Use VS Code Live Server to keep browser storage working consistently across pages.
 
 1. Open the project folder in VS Code.
-2. Start Live Server from `html/index.html` (right-click → **Open with Live Server**).
+2. Start Live Server from `index.html` (right-click → **Open with Live Server**).
 
-All pages link to each other from the navigation bar. If you use VS Code, the **Live Server** extension (right-click `html/index.html` → **Open with Live Server**) refreshes the page as you edit.
+All pages link to each other from the navigation bar. If you use VS Code, the **Live Server** extension (right-click `index.html` → **Open with Live Server**) refreshes the page as you edit.
 
 ## Pages
 
