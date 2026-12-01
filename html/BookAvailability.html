@@ -21,8 +21,9 @@
             <a href="html/MyAccount.html">My Account</a>
         </nav>
         <details class="account-menu">
-            <summary><svg class="user-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.6-4 2.9-6 6.5-6s5.9 2 6.5 6"></path></svg> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
+            <summary><span class="user-icon" aria-hidden="true">♙</span> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
             <div class="account-menu-panel">
+                <a href="html/MyAccount.html">My Account</a>
                 <a href="html/Help.html">Help &amp; FAQ</a>
                 <a href="html/Login.html">Log out</a>
             </div>
@@ -64,7 +65,6 @@
                             <th scope="col">Collection</th>
                             <th scope="col">Call number</th>
                             <th scope="col">Status</th>
-                            <th scope="col">Action</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -73,21 +73,18 @@
                             <td data-label="Collection">Adult Fiction</td>
                             <td data-label="Call number">FIC LEE</td>
                             <td data-label="Status"><span class="copy-status is-available">Available now</span></td>
-                            <td data-label="Action"><a class="availability-branch-action" data-availability-action href="html/PlaceHold.html">Choose this branch</a></td>
                         </tr>
                         <tr>
                             <th scope="row">Harvest Hills Library</th>
                             <td data-label="Collection">Adult Fiction</td>
                             <td data-label="Call number">FIC LEE</td>
                             <td data-label="Status"><span class="copy-status is-checked-out">Checked out</span><small class="status-note">Expected back Nov 4</small></td>
-                            <td data-label="Action"><a class="availability-branch-action" data-availability-action href="html/PlaceHold.html">Choose this branch</a></td>
                         </tr>
                         <tr>
                             <th scope="row">Sage Hill Library</th>
                             <td data-label="Collection">Adult Fiction</td>
                             <td data-label="Call number">FIC LEE</td>
                             <td data-label="Status"><span class="copy-status is-on-hold">On hold for another user</span></td>
-                            <td data-label="Action"><a class="availability-branch-action" data-availability-action href="html/PlaceHold.html">Choose this branch</a></td>
                         </tr>
                     </tbody>
                 </table>

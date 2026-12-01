@@ -21,8 +21,9 @@
             <a class="active" href="html/MyAccount.html">My Account</a>
         </nav>
         <details class="account-menu">
-            <summary><svg class="user-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.6-4 2.9-6 6.5-6s5.9 2 6.5 6"></path></svg> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
+            <summary><span class="user-icon" aria-hidden="true">♙</span> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
             <div class="account-menu-panel">
+                <a href="html/MyAccount.html">My Account</a>
                 <a href="html/Help.html">Help &amp; FAQ</a>
                 <a href="html/Login.html">Log out</a>
             </div>
@@ -42,8 +43,6 @@
                         <option value="Fish Creek Library">Fish Creek Library</option>
                         <option value="Saddletowne Library">Saddletowne Library</option>
                         <option value="Westbrook Library">Westbrook Library</option>
-                        <option value="Harvest Hills Library">Harvest Hills Library</option>
-                        <option value="Sage Hill Library">Sage Hill Library</option>
                     </select>
                 </label>
             </div>
@@ -51,16 +50,16 @@
         </section>
 
         <section class="account-summary" aria-label="Account summary">
-            <a class="summary-card" href="#borrowed-title" aria-label="Go to borrowed items">
+            <article class="summary-card">
                 <span class="summary-icon" aria-hidden="true">▤</span>
                 <span class="summary-number">2</span>
                 <span class="summary-label">Items borrowed</span>
-            </a>
-            <a class="summary-card" href="#holds-title" aria-label="Go to items on hold">
+            </article>
+            <article class="summary-card">
                 <span class="summary-icon" aria-hidden="true">◷</span>
                 <span class="summary-number" data-hold-count>1</span>
                 <span class="summary-label" data-hold-count-label>Item on hold</span>
-            </a>
+            </article>
             <article class="summary-card">
                 <span class="summary-icon" aria-hidden="true">$</span>
                 <span class="summary-number">$0.00</span>
@@ -100,7 +99,7 @@
                     <p class="item-due-date">Due Nov 1 · 6 days left</p>
                 </div>
                 <div class="renewal-status is-ineligible"><span>Cannot renew · another reader has placed a hold</span></div>
-                <button class="renew-item-button" type="button" disabled>Unavailable</button>
+                <button class="renew-item-button" type="button" disabled>Cannot renew</button>
             </article>
         </section>
 

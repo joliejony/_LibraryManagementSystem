@@ -2,7 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
     const app = window.CPLPrototype;
     if (app.blocked) return;
-    const { eventsKey, readJSON, writeJSON, make, confirmAction } = app;
+    const { eventsKey, readJSON, writeJSON, make } = app;
     /* ---------- Events ---------- */
     const readRegistrations = () => readJSON(eventsKey, []);
     const writeRegistrations = (items) => writeJSON(eventsKey, items);
@@ -70,15 +70,8 @@ document.addEventListener("DOMContentLoaded", () => {
             eventDialog.returnValue = "";
             eventDialog.showModal();
         });
-        card.querySelector("[data-cancel-event]")?.addEventListener("click", async () => {
+        card.querySelector("[data-cancel-event]")?.addEventListener("click", () => {
             const info = eventInfo(card);
-            const confirmed = await confirmAction({
-                title: "Cancel this registration?",
-                message: `Cancel your registration for ${info.title}? Your spot will be released.`,
-                confirmLabel: "Cancel registration",
-                cancelLabel: "Keep registration"
-            });
-            if (!confirmed) return;
             writeRegistrations(readRegistrations().filter((entry) => entry.id !== info.id));
             renderEventCard(card, `Registration cancelled for <strong>${info.title}</strong>. Your spot has been released.`);
             card.querySelector("[data-register-event]")?.focus();
@@ -117,14 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const cancel = make("button", "secondary-action", "Cancel registration");
             cancel.type = "button";
             cancel.setAttribute("aria-label", `Cancel registration for ${item.title}`);
-            cancel.addEventListener("click", async () => {
-                const confirmed = await confirmAction({
-                    title: "Cancel this registration?",
-                    message: `Cancel your registration for ${item.title}? Your spot will be released.`,
-                    confirmLabel: "Cancel registration",
-                    cancelLabel: "Keep registration"
-                });
-                if (!confirmed) return;
+            cancel.addEventListener("click", () => {
                 writeRegistrations(readRegistrations().filter((entry) => entry.id !== item.id));
                 renderMyEvents();
                 const feedback = document.querySelector("#my-events-feedback");

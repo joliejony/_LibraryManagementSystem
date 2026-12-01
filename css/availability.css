@@ -78,7 +78,7 @@
     grid-column: 2;
     margin-top: 3px;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 10px;
 }
 
 .branch-availability {
@@ -106,7 +106,7 @@
 
 .branch-count {
     color: var(--muted);
-    font-size: 12px;
+    font-size: 11px;
 }
 
 .availability-table-wrap {
@@ -128,13 +128,13 @@
     padding: 15px 18px;
     border-bottom: 1px solid #edf0ed;
     color: #46565d;
-    font-size: 12px;
+    font-size: 11px;
 }
 
 .availability-table thead th {
     background: #f2f6f4;
     color: var(--blue-deep);
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 700;
 }
 

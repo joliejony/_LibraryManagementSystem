@@ -65,6 +65,10 @@
     font-weight: 700;
 }
 
+.events-page .event p:nth-of-type(1)::first-letter {
+    color: var(--orange);
+}
+
 .event-register {
     display: inline-flex;
     align-items: center;
@@ -74,7 +78,7 @@
     border-radius: 5px;
     background: var(--orange);
     color: #2d3030;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
     text-decoration: none;
     transition: background .2s, transform .2s;
@@ -99,7 +103,7 @@
 
 .events-page footer p {
     margin: 0;
-    font-size: 12px;
+    font-size: 11px;
 }
 
 @media (max-width: 900px) {

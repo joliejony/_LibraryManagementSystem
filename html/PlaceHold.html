@@ -21,8 +21,9 @@
             <a href="html/MyAccount.html">My Account</a>
         </nav>
         <details class="account-menu">
-            <summary><svg class="user-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.6-4 2.9-6 6.5-6s5.9 2 6.5 6"></path></svg> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
+            <summary><span class="user-icon" aria-hidden="true">♙</span> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
             <div class="account-menu-panel">
+                <a href="html/MyAccount.html">My Account</a>
                 <a href="html/Help.html">Help &amp; FAQ</a>
                 <a href="html/Login.html">Log out</a>
             </div>
@@ -42,7 +43,7 @@
                     <h2 id="hold-book-title">To Kill a Mockingbird</h2>
                     <p class="hold-book-author">Harper Lee</p>
                     <p class="catalogue-rating" aria-label="Rated 4.26 out of 5 stars"><span aria-hidden="true">★★★★★</span> 4.26</p>
-                    <p class="hold-book-format">Selected format: <strong data-hold-format>Choose a format below</strong></p>
+                    <p class="hold-book-format">Format: <strong data-hold-format>Not chosen yet</strong> · <a href="html/BookDetails.html#format-title" data-change-format>Change</a></p>
                     <button class="favourite-action" type="button" data-save-book data-book-title="To Kill a Mockingbird" data-book-author="Harper Lee" aria-pressed="false">
                         <span aria-hidden="true">♡</span> Add to Saved Books
                     </button>
@@ -51,17 +52,9 @@
 
             <section class="pickup-card" aria-labelledby="pickup-title">
                 <div data-hold-form>
-                <p class="eyebrow" data-pickup-eyebrow>HOLD DETAILS</p>
-                <h2 id="pickup-title">Choose format and pickup branch</h2>
-                <p class="pickup-description" data-pickup-description>Choose a format and branch for this hold. Your preferred branch is preselected.</p>
-                <label for="hold-format">Format</label>
-                <select id="hold-format" name="format" required>
-                    <option value="" selected>Choose a format</option>
-                    <option value="book">Book</option>
-                    <option value="ebook">eBook</option>
-                    <option value="audiobook">Audiobook</option>
-                </select>
-                <p class="hold-format-warning" data-format-warning hidden>Select a format to continue.</p>
+                <p class="eyebrow" data-pickup-eyebrow>PICKUP DETAILS</p>
+                <h2 id="pickup-title">Choose a pickup branch</h2>
+                <p class="pickup-description" data-pickup-description>Your account’s preferred branch is selected. You can choose another location below.</p>
                 <div data-pickup-fields>
                 <label for="pickup-branch">Pickup location</label>
                 <select id="pickup-branch" name="branch">
@@ -70,15 +63,11 @@
                     <option value="Fish Creek Library">Fish Creek Library</option>
                     <option value="Saddletowne Library">Saddletowne Library</option>
                     <option value="Westbrook Library">Westbrook Library</option>
-                    <option value="Harvest Hills Library">Harvest Hills Library</option>
-                    <option value="Sage Hill Library">Sage Hill Library</option>
                 </select>
                 </div>
-                <label class="save-preferred-option" data-save-preferred-field for="save-preferred-branch">
-                    <input id="save-preferred-branch" type="checkbox">
-                    Save this branch as my preferred branch
-                </label>
-                <button class="confirm-hold-button" type="button" data-confirm-hold disabled>Place Hold <span aria-hidden="true">→</span></button>
+                <button class="confirm-hold-button" type="button" data-confirm-hold>Place Hold <span aria-hidden="true">→</span></button>
+                <p class="hold-format-warning" data-format-warning hidden>Choose a format on the book details page before placing a hold. <a href="html/BookDetails.html#format-title">Choose a format</a></p>
+                <a class="cancel-hold-link" href="html/BookDetails.html">Back</a>
                 </div>
                 <div class="hold-success" data-hold-success tabindex="-1" hidden>
                     <p class="eyebrow">HOLD CONFIRMED</p>

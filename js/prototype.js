@@ -27,35 +27,6 @@
         if (text !== undefined) element.textContent = text;
         return element;
     };
-    const confirmAction = ({ title, message, confirmLabel = "Confirm", cancelLabel = "Keep it" }) => new Promise((resolve) => {
-        const dialog = make("dialog", "prototype-dialog action-confirm-dialog");
-        const heading = make("h2", "", title);
-        heading.id = "action-confirm-title";
-        dialog.setAttribute("aria-labelledby", heading.id);
-        const copy = make("p", "", message);
-        const actions = make("div", "dialog-actions");
-        const cancel = make("button", "secondary-action", cancelLabel);
-        cancel.type = "button";
-        const confirm = make("button", "place-hold-action", confirmLabel);
-        confirm.type = "button";
-        actions.append(cancel, confirm);
-        dialog.append(heading, copy, actions);
-        document.body.append(dialog);
-        let settled = false;
-        const finish = (accepted) => {
-            if (settled) return;
-            settled = true;
-            dialog.close();
-            dialog.remove();
-            resolve(accepted);
-        };
-        cancel.addEventListener("click", () => finish(false));
-        confirm.addEventListener("click", () => finish(true));
-        dialog.addEventListener("cancel", (event) => { event.preventDefault(); finish(false); });
-        dialog.addEventListener("close", () => finish(false), { once: true });
-        dialog.showModal();
-        cancel.focus();
-    });
 
     /* Catalogue facts, so saved books and holds always show the right title, author and cover. */
     const catalogue = {
@@ -95,7 +66,7 @@
     const pageBook = bookById(params.get("book") || "to-kill-a-mockingbird");
     const app = {
         sessionKey, savedKey, branchKey, holdsKey, eventsKey, ratingsKey,
-        getStorage, setStorage, readJSON, writeJSON, make, confirmAction,
+        getStorage, setStorage, readJSON, writeJSON, make,
         catalogue, descriptions, formatLabels, params, slugify, bookById, pageBook,
         blocked: false, isSignedIn: false
     };
