@@ -2,29 +2,30 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Help and frequently asked questions about holds, renewals, pickup, and events at Calgary Public Library.">
     <title>Help &amp; FAQ | Calgary Public Library</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="help-page">
     <header class="site-header">
-        <a class="brand" href="index.html" aria-label="Calgary Public Library home">
+        <a class="brand" href="html/index.html" aria-label="Calgary Public Library home">
             <span class="brand-mark"><img src="images/logo.jpg" alt="" class="brand-logo-image"></span>
             <span class="brand-name">Calgary Public Library</span>
         </a>
         <nav class="navigation" aria-label="Main navigation">
-            <a href="index.html">Home</a>
-            <a href="Browse.html">Browse</a>
-            <a href="Events.html">Events</a>
-            <a href="MyAccount.html">My Account</a>
+            <a href="html/index.html">Home</a>
+            <a href="html/Browse.html">Browse</a>
+            <a href="html/Events.html">Events</a>
+            <a href="html/MyAccount.html">My Account</a>
         </nav>
         <details class="account-menu">
             <summary><span class="user-icon" aria-hidden="true">♙</span> Account <span class="account-chevron" aria-hidden="true">⌄</span></summary>
             <div class="account-menu-panel">
-                <a href="MyAccount.html">My Account</a>
-                <a href="Help.html">Help &amp; FAQ</a>
-                <a href="Login.html">Log out</a>
+                <a href="html/MyAccount.html">My Account</a>
+                <a href="html/Help.html">Help &amp; FAQ</a>
+                <a href="html/Login.html">Log out</a>
             </div>
         </details>
     </header>
@@ -42,7 +43,7 @@
                     <h2 class="help-topic-title">Holds</h2>
                     <details>
                         <summary>How do I place a hold?<span>+</span></summary>
-                        <p>Open a book’s details page, choose a format (Book, eBook or Audiobook), then select <strong>Place Hold</strong>. For printed books, choose the branch where you want to pick it up. Your new hold appears under <a href="MyAccount.html#holds-title">My Account → Items on hold</a> with a “Waiting” status.</p>
+                        <p>Open a book’s details page, choose a format (Book, eBook or Audiobook), then select <strong>Place Hold</strong>. For printed books, choose the branch where you want to pick it up. Your new hold appears under <a href="html/MyAccount.html#holds-title">My Account → Items on hold</a> with a “Waiting” status.</p>
                     </details>
                     <details>
                         <summary>How will I know when my hold is ready?<span>+</span></summary>
@@ -58,13 +59,13 @@
                     </details>
                     <details>
                         <summary>How do I cancel a hold?<span>+</span></summary>
-                        <p>Go to <a href="MyAccount.html#holds-title">My Account → Items on hold</a> and select <strong>Cancel hold</strong> beside the item.</p>
+                        <p>Go to <a href="html/MyAccount.html#holds-title">My Account → Items on hold</a> and select <strong>Cancel hold</strong> beside the item.</p>
                     </details>
 
                     <h2 class="help-topic-title">Borrowing &amp; renewing</h2>
                     <details>
                         <summary>How do I renew a book?<span>+</span></summary>
-                        <p>In <a href="MyAccount.html#borrowed-title">My Account → Borrowed items</a>, select <strong>Renew item</strong>, or <strong>Renew all</strong> to renew every eligible item at once.</p>
+                        <p>In <a href="html/MyAccount.html#borrowed-title">My Account → Borrowed items</a>, select <strong>Renew item</strong>, or <strong>Renew all</strong> to renew every eligible item at once.</p>
                     </details>
                     <details>
                         <summary>Why can’t I renew an item?<span>+</span></summary>
@@ -78,13 +79,13 @@
                     </details>
                     <details>
                         <summary>How do I see or cancel my event registrations?<span>+</span></summary>
-                        <p>Your registrations are listed in <a href="MyAccount.html#events-title">My Account → My events</a>. Select <strong>Cancel registration</strong> to free up your spot for someone else.</p>
+                        <p>Your registrations are listed in <a href="html/MyAccount.html#events-title">My Account → My events</a>. Select <strong>Cancel registration</strong> to free up your spot for someone else.</p>
                     </details>
 
                     <h2 class="help-topic-title">Your account</h2>
                     <details>
                         <summary>I forgot my password. What do I do?<span>+</span></summary>
-                        <p>On the <a href="Login.html">Log in</a> page, select <strong>Forgot password?</strong>, enter the email on your demo account, then choose a new password. It is saved in this browser; no reset email is sent.</p>
+                        <p>On the <a href="html/Login.html">Log in</a> page, select <strong>Forgot password?</strong>, enter the email on your demo account, then choose a new password. It is saved in this browser; no reset email is sent.</p>
                     </details>
                     <details>
                         <summary>Can I change or remove a rating?<span>+</span></summary>
@@ -103,12 +104,12 @@
     </main>
 
     <footer class="site-footer">
-        <a class="footer-brand" href="index.html">
+        <a class="footer-brand" href="html/index.html">
             <span class="brand-mark"><img src="images/logo.jpg" alt="" class="brand-logo-image"></span>
             <span>Calgary Public Library</span>
         </a>
         <span>Curiosity lives here.</span>
-        <a class="footer-help-link" href="Help.html">Help &amp; FAQ</a>
+        <a class="footer-help-link" href="html/Help.html">Help &amp; FAQ</a>
         <small>Library catalogue · CPSC 481</small>
     </footer>
     <script src="js/prototype.js" defer></script>

@@ -78,7 +78,7 @@
         if (["MyAccount.html", "PlaceHold.html"].includes(currentPage) && !app.isSignedIn) {
             app.blocked = true;
             const returnTo = `${currentPage}${location.search}${location.hash}`;
-            location.replace(`Login.html?next=${encodeURIComponent(returnTo)}`);
+            location.replace(new URL(`html/Login.html?next=${encodeURIComponent(returnTo)}`, document.baseURI).href);
         }
     });
 })();

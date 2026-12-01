@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".account-menu a").forEach((link) => {
         if (link.textContent.trim().toLowerCase() === "log out") {
             link.textContent = isSignedIn ? "Log out" : "Sign in";
-            link.href = isSignedIn ? "Login.html?logout=1" : "Login.html";
+            link.href = isSignedIn ? "html/Login.html?logout=1" : "html/Login.html";
         }
     });
     if (params.get("logout") === "1") {
@@ -115,15 +115,15 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             setStorage(sessionKey, "true");
             setStorage(currentUserKey, member.email);
-            let destination = "MyAccount.html";
+            let destination = "html/MyAccount.html";
             if (next) {
                 try {
                     const candidate = new URL(next, location.href);
                     const allowedPages = ["MyAccount.html", "PlaceHold.html", "BookDetails.html", "Browse.html", "Events.html"];
-                    if (candidate.origin === location.origin && allowedPages.includes(candidate.pathname.split("/").pop())) destination = `${candidate.pathname.split("/").pop()}${candidate.search}${candidate.hash}`;
+                    if (candidate.origin === location.origin && allowedPages.includes(candidate.pathname.split("/").pop())) destination = candidate.href;
                 } catch { /* Invalid return path: use the account page. */ }
             }
-            location.href = destination;
+            location.href = destination.startsWith("http") ? destination : new URL(destination, document.baseURI).href;
         });
         [idInput, passwordInput].forEach((input) => input.addEventListener("input", () => input.removeAttribute("aria-invalid")));
     }

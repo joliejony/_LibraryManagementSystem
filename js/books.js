@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
             image.alt = `Cover of ${book.title}${author ? ` by ${author}` : ""}`;
             const info = make("div");
             const titleLink = make("a", "", book.title);
-            titleLink.href = `BookDetails.html?book=${encodeURIComponent(slugify(book.title))}`;
+            titleLink.href = `html/BookDetails.html?book=${encodeURIComponent(slugify(book.title))}`;
             const heading = make("h3"); heading.append(titleLink);
             info.append(heading, make("p", "", author));
             const remove = make("button", "remove-saved-button", "Remove from Saved Books");
@@ -140,7 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
             bookInput.value = pageBook.id;
         }
         const availabilityLink = detailsMain.querySelector(".availability-action");
-        if (availabilityLink) availabilityLink.href = `BookAvailability.html?book=${encodeURIComponent(pageBook.id)}`;
+        if (availabilityLink) availabilityLink.href = `html/BookAvailability.html?book=${encodeURIComponent(pageBook.id)}`;
         const changeLink = document.querySelector("[data-change-format]");
         if (changeLink) changeLink.href = `${location.pathname}?book=${encodeURIComponent(pageBook.id)}#format-title`;
     }
@@ -160,7 +160,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (value) value.textContent = ` ${catalogue[pageBook.title].rating}`;
         }
         const back = availabilityMain.querySelector(".back-to-results");
-        if (back) back.href = `BookDetails.html?book=${encodeURIComponent(pageBook.id)}`;
+        if (back) back.href = `html/BookDetails.html?book=${encodeURIComponent(pageBook.id)}`;
         const summary = availabilityMain.querySelector(".availability-summary");
         if (summary) {
             const status = summary.querySelector("strong"), note = summary.querySelector("small");
@@ -273,6 +273,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll(".rate-now-button").forEach((button) => button.addEventListener("click", () => {
         const title = button.closest("article")?.querySelector("h3")?.textContent.trim();
-        if (title) location.href = `BookDetails.html?book=${encodeURIComponent(slugify(title))}#rating`;
+        if (title) location.href = new URL(`html/BookDetails.html?book=${encodeURIComponent(slugify(title))}#rating`, document.baseURI).href;
     }));
 });

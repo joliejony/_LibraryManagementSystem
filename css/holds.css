@@ -1,0 +1,187 @@
+/* Place Hold page */
+.place-hold-page {
+    min-height: 100vh;
+    background: #fbfaf7;
+}
+
+.place-hold-main {
+    width: 89%;
+    max-width: 1080px;
+    min-height: 650px;
+    margin: 0 auto;
+    padding: 36px 0 80px;
+}
+
+.place-hold-main > h1 {
+    margin: 0;
+    color: var(--blue-deep);
+    font: 600 clamp(34px, 4vw, 46px) / 1.15 var(--serif);
+}
+
+.place-hold-intro {
+    margin: 8px 0 25px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.place-hold-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr);
+    align-items: start;
+    gap: 22px;
+}
+
+.hold-book-summary,
+.pickup-card {
+    border: 1px solid #e4e7e3;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 6px 22px rgba(30, 57, 66, .05);
+}
+
+.hold-book-summary {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    align-items: center;
+    gap: 22px;
+    padding: 22px;
+}
+
+.hold-book-summary > img {
+    width: 150px;
+    height: 220px;
+    border-radius: 4px;
+    background: #e8efed;
+    object-fit: cover;
+}
+
+.hold-book-info .eyebrow,
+.pickup-card .eyebrow {
+    margin-bottom: 7px;
+    color: #b26d3a;
+}
+
+.hold-book-info h2,
+.pickup-card h2 {
+    margin: 0;
+    color: var(--blue-deep);
+    font: 600 25px / 1.25 var(--serif);
+}
+
+.hold-book-author {
+    margin: 6px 0 9px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.hold-book-format {
+    margin: 5px 0 0;
+    color: #52636a;
+    font-size: 11px;
+}
+
+.hold-book-info .favourite-action {
+    margin: 15px 0 0;
+}
+
+.pickup-card {
+    padding: 25px;
+}
+
+.pickup-card h2 {
+    font-size: 22px;
+}
+
+.pickup-description {
+    margin: 9px 0 20px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+.pickup-card label {
+    display: block;
+    margin-bottom: 7px;
+    color: #34464d;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.pickup-card select {
+    width: 100%;
+    min-height: 46px;
+    padding: 9px 11px;
+    border: 1px solid #b8c9c9;
+    border-radius: 5px;
+    background: #fff;
+    color: #35464e;
+    font: 600 11px var(--sans);
+}
+
+.confirm-hold-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px 15px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--orange);
+    color: #2d3030;
+    font: 700 12px var(--sans);
+    cursor: pointer;
+}
+
+.confirm-hold-button:hover {
+    background: #f3b77e;
+}
+
+.confirm-hold-button span {
+    font-size: 18px;
+}
+
+.cancel-hold-link {
+    display: inline-block;
+    margin-top: 13px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.cancel-hold-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+    .place-hold-main {
+        width: 90%;
+        padding: 28px 0 58px;
+    }
+
+    .place-hold-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hold-book-summary {
+        grid-template-columns: 110px minmax(0, 1fr);
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .hold-book-summary > img {
+        width: 110px;
+        height: 165px;
+    }
+
+    .hold-book-info h2 {
+        font-size: 21px;
+    }
+
+    .pickup-card {
+        padding: 20px;
+    }
+}
+
+

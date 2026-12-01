@@ -101,11 +101,11 @@ document.addEventListener("DOMContentLoaded", () => {
         if (changeFormat) {
             const returnParams = new URLSearchParams({ book: pageBook.id });
             if (format) returnParams.set("format", format);
-            changeFormat.href = `BookDetails.html?${returnParams.toString()}#format-title`;
+            changeFormat.href = `html/BookDetails.html?${returnParams.toString()}#format-title`;
             changeFormat.textContent = format ? "Change" : "Choose a format";
         }
-        success?.querySelectorAll('a[href="BookDetails.html"]').forEach((link) => { link.href = `BookDetails.html?book=${encodeURIComponent(pageBook.id)}`; });
-        document.querySelectorAll('.place-hold-main a[href="BookDetails.html"]').forEach((link) => { link.href = `BookDetails.html?book=${encodeURIComponent(pageBook.id)}`; });
+        success?.querySelectorAll('a[href="html/BookDetails.html"]').forEach((link) => { link.href = `html/BookDetails.html?book=${encodeURIComponent(pageBook.id)}`; });
+        document.querySelectorAll('.place-hold-main a[href="html/BookDetails.html"]').forEach((link) => { link.href = `html/BookDetails.html?book=${encodeURIComponent(pageBook.id)}`; });
         if (!format) {
             confirmButton.disabled = true;
             document.querySelector("[data-format-warning]").hidden = false;
@@ -167,7 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (count) count.textContent = holds.length;
         if (countLabel) countLabel.textContent = holds.length === 1 ? "Item on hold" : "Items on hold";
         if (!holds.length) {
-            holdList.innerHTML = '<p class="saved-empty-state">You have no items on hold. <a href="Browse.html">Browse the catalogue</a> to place one.</p>';
+            holdList.innerHTML = '<p class="saved-empty-state">You have no items on hold. <a href="html/Browse.html">Browse the catalogue</a> to place one.</p>';
             return;
         }
         holds.forEach((hold) => {

@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!card || eventDialog.returnValue !== "confirm") return;
         const info = eventInfo(card);
         if (!isRegistered(info.id)) writeRegistrations([...readRegistrations(), info]);
-        renderEventCard(card, `✓ You’re registered for <strong>${info.title}</strong> on ${info.date} at ${info.time}. Find it in <a href="MyAccount.html#events-title">My Account → My events</a>.`);
+        renderEventCard(card, `✓ You’re registered for <strong>${info.title}</strong> on ${info.date} at ${info.time}. Find it in <a href="html/MyAccount.html#events-title">My Account → My events</a>.`);
         card.querySelector("[data-cancel-event]")?.focus();
     });
 
@@ -94,7 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const items = readRegistrations().sort((a, b) => new Date(a.date) - new Date(b.date));
         myEvents.innerHTML = "";
         if (!items.length) {
-            myEvents.innerHTML = '<p class="saved-empty-state">You haven’t registered for any events yet. <a href="Events.html">Browse upcoming events</a>.</p>';
+            myEvents.innerHTML = '<p class="saved-empty-state">You haven’t registered for any events yet. <a href="html/Events.html">Browse upcoming events</a>.</p>';
             return;
         }
         items.forEach((item) => {

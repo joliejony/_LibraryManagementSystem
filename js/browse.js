@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const heading = card.querySelector("h3");
             const title = heading?.textContent.trim();
             if (!title || !catalogue[title]) return;
-            const id = slugify(title), detailsUrl = `BookDetails.html?book=${encodeURIComponent(id)}`;
+            const id = slugify(title), detailsUrl = `html/BookDetails.html?book=${encodeURIComponent(id)}`;
             card.dataset.bookId = id;
             let titleLink = heading.querySelector("a");
             if (!titleLink) { titleLink = make("a", "", title); heading.replaceChildren(titleLink); }
@@ -38,13 +38,13 @@ document.addEventListener("DOMContentLoaded", () => {
             const availability = card.querySelector(".location-indicator");
             if (availability) {
                 const link = availability.tagName === "A" ? availability : Object.assign(document.createElement("a"), { className: availability.className, innerHTML: availability.innerHTML });
-                link.href = `BookAvailability.html?book=${encodeURIComponent(id)}`;
+                link.href = `html/BookAvailability.html?book=${encodeURIComponent(id)}`;
                 if (availability !== link) availability.replaceWith(link);
             }
-            card.querySelector(".borrow-button")?.addEventListener("click", () => { location.href = `${detailsUrl}#format-title`; });
+            card.querySelector(".borrow-button")?.addEventListener("click", () => { location.href = new URL(`${detailsUrl}#format-title`, document.baseURI).href; });
         });
 
-        // Pre-set filters from the URL, e.g. Browse.html?age=kids or ?format=ebook&q=mystery
+        // Pre-set filters from the URL, e.g. html/Browse.html?age=kids or ?format=ebook&q=mystery
         filters.forEach((filter) => {
             const value = params.get(filter.dataset.catalogueFilter);
             if (value && [...filter.options].some((option) => option.value === value)) filter.value = value;

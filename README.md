@@ -9,27 +9,27 @@ It is a front-end prototype only. There is no server or database, so logins, hol
 No install or build step is needed. Use VS Code Live Server to keep browser storage working consistently across pages.
 
 1. Open the project folder in VS Code.
-2. Start Live Server from `index.html` (right-click → **Open with Live Server**).
+2. Start Live Server from `html/index.html` (right-click → **Open with Live Server**).
 
-All pages link to each other from the navigation bar. If you use VS Code, the **Live Server** extension (right-click `index.html` → **Open with Live Server**) refreshes the page as you edit.
+All pages link to each other from the navigation bar. If you use VS Code, the **Live Server** extension (right-click `html/index.html` → **Open with Live Server**) refreshes the page as you edit.
 
 ## Pages
 
 | Page | File | What it shows |
 | --- | --- | --- |
-| Home | `index.html` | Search, browse by audience (kids, teens, adults, eBooks), staff picks and upcoming events |
-| Browse | `Browse.html` | Search and filter the 11 sample catalogue titles by age group, format and availability; sort results |
-| Book details | `BookDetails.html?book=...` | Details for the selected title, with rating, saving and format choice |
-| Book availability | `BookAvailability.html?book=...` | Sample location or online availability for the selected title |
-| Place a hold | `PlaceHold.html` | Choosing a format and pickup branch and confirming a hold (sign-in required) |
-| My Account | `MyAccount.html` | Borrowed items and renewals, holds, My events, Saved Books, recently read (sign-in required) |
-| Events | `Events.html` | Event list with filters, key-fact tags and registration |
-| Help & FAQ | `Help.html` | Answers about holds, renewals, pickup deadlines and events |
-| Log in | `Login.html` | Member sign-in screen, including the failed-login message |
+| Home | `html/index.html` | Search, browse by audience (kids, teens, adults, eBooks), staff picks and upcoming events |
+| Browse | `html/Browse.html` | Search and filter the 11 sample catalogue titles by age group, format and availability; sort results |
+| Book details | `html/BookDetails.html?book=...` | Details for the selected title, with rating, saving and format choice |
+| Book availability | `html/BookAvailability.html?book=...` | Sample location or online availability for the selected title |
+| Place a hold | `html/PlaceHold.html` | Choosing a format and pickup branch and confirming a hold (sign-in required) |
+| My Account | `html/MyAccount.html` | Borrowed items and renewals, holds, My events, Saved Books, recently read (sign-in required) |
+| Events | `html/Events.html` | Event list with filters, key-fact tags and registration |
+| Help & FAQ | `html/Help.html` | Answers about holds, renewals, pickup deadlines and events |
+| Log in | `html/Login.html` | Member sign-in screen, including the failed-login message |
 
 ## Interactive features
 
-JavaScript is split by feature under `js/`, so each file is easier to follow:
+HTML pages are under `html/`, CSS modules are under `css/`, and JavaScript is split by feature under `js/`, so each file is easier to follow:
 
 - `js/prototype.js` contains shared catalogue data, storage helpers, and the sign-in check for protected pages.
 - `js/books.js` handles Saved Books, book details, availability, and ratings.
