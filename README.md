@@ -6,7 +6,7 @@ It is a front-end prototype only. There is no server or database, so logins, hol
 
 ## Viewing the prototype
 
-No install or build step is needed. Use VS Code Live Server to keep browser storage working consistently across pages.
+No install or build step is needed. Use VS Code Live Server to run the prototype locally and keep browser storage working across pages.
 
 1. Open the project folder in VS Code.
 2. Start Live Server from `index.html` (right-click → **Open with Live Server**).
