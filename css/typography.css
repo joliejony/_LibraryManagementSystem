@@ -1,0 +1,118 @@
+/* Readability pass: raise supporting copy and controls while keeping the layout. */
+body { font-size: 16px; }
+.eyebrow { font-size: 12px; }
+
+.hero-description,
+.event-feature-copy > p:not(.eyebrow),
+.browse-prompt,
+.place-hold-intro,
+.pickup-description,
+.book-description p,
+.help-page .faq-block details p { font-size: 15px; }
+
+.search-form input,
+.catalogue-search input,
+.login-form input { font-size: 15px; }
+
+.search-form button,
+.catalogue-search button,
+.borrow-button,
+.confirm-hold-button,
+.event-register,
+.login-submit,
+.login-form button,
+.light-button { font-size: 14px; }
+
+.popular-searches { font-size: 13px; }
+.popular-searches a { font-size: 12px; }
+.photo-caption,
+.floating-note,
+.floating-note strong { font-size: 13px; }
+.floating-note small { font-size: 12px; }
+.hero-bottom { font-size: 11px; }
+
+.category-text small,
+.book-type,
+.event-kind,
+.event-date span,
+.format-tag,
+.format-labels span { font-size: 10px; }
+.category-text > span { font-size: 12px; }
+.book-info p,
+.event-details p,
+.event-meta,
+.faq-block details p,
+.contact-block > a,
+.site-footer > span { font-size: 13px; }
+.availability { font-size: 12px; }
+.event-date span { letter-spacing: .7px; }
+.event-kind { letter-spacing: .6px; }
+.light-button { font-size: 13px; }
+.faq-block details { font-size: 14px; }
+.faq-block details p { font-size: 13px; }
+.site-footer small { font-size: 11px; }
+
+.browse-prompt,
+.place-hold-intro,
+.hold-book-author,
+.pickup-description,
+.pickup-card label,
+.pickup-card select,
+.hold-book-format,
+.cancel-hold-link,
+.back-to-results,
+.book-detail-author,
+.book-detail-rating,
+.text-action,
+.availability-book-info > p:not(.catalogue-rating),
+.availability-summary,
+.branch-count,
+.availability-table th,
+.availability-table td,
+.status-note,
+.availability-note,
+.catalogue-author,
+.catalogue-rating,
+.availability-row,
+.catalogue-filters button,
+.catalogue-filter-bar label,
+.catalogue-filter-bar select,
+.catalogue-filter-reset,
+.results-heading p,
+.library-card-number,
+.account-browse-link,
+.summary-label,
+.saved-empty-state,
+.hold-success-message,
+.event-result-count,
+.event-requirements summary,
+.event-requirements p,
+.event-prototype-note,
+.event-confirm-list div,
+.login-intro,
+.login-form label,
+.login-prototype-note,
+.help-page .faq-block details,
+.help-page .faq-block details p { font-size: 14px; }
+
+.catalogue-rating small { font-size: 12px; }
+.format-labels span,
+.event-tag { font-size: 11px; }
+.copy-status { font-size: 12px; }
+.event-requirements p { font-size: 13px !important; }
+
+.events-page .event p { font-size: 15px; }
+.events-page .event p:nth-of-type(1),
+.events-page .event p:nth-of-type(2) { font-size: 14px; }
+.events-page footer p { font-size: 12px; }
+.event-dropin-note,
+.event-card-status { font-size: 14px !important; }
+
+.login-form label { font-size: 14px; }
+.login-prototype-note { font-size: 13px; }
+
+@media (max-width: 600px) {
+    .hero-description { font-size: 15px; }
+    .popular-searches { font-size: 12px; }
+    .events-page .event p { font-size: 14px; }
+}
